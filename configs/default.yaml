@@ -1,0 +1,32 @@
+# VeriTrade Default Configuration
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  path: null
+  timeout: 30
+
+api:
+  host: "0.0.0.0"
+  port: 8080
+  api_key: null
+  rate_limit: 100
+
+logging:
+  level: "INFO"
+  format: "json"
+  file: null
+
+testing:
+  symbol: "EURUSD"
+  timeframe: "H1"
+  initial_balance: 10000.0
+  leverage: 100
+
+evidence:
+  enabled: true
+  directory: "./evidence"
+  screenshots: true
+  logs: true
+  max_size_mb: 100
