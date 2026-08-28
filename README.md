@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # VeriTrade
 Autonomous Trading System Verification Framework
 =======
@@ -212,4 +212,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 **Remember: Verify before you trade!** 🎯
->>>>>>> a9336f5 (Initial commit - VeriTrade project setup)
